@@ -32,7 +32,7 @@ public class Product {
     public void increaseStock (int amount ) {
     if(amount>0) {
         StockQuantity = StockQuantity + amount;
-        System.out.println("Stock is incresed successfully to :");
+        System.out.println("Stock is increased successfully to :");
     }
     else{
         System.out.println("amount should be in positive ");

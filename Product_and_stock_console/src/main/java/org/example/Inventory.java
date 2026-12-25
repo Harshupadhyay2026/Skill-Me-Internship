@@ -47,4 +47,17 @@ public class Inventory {
             System.out.println("---------------------------------");
         }
     }
+
+    public List<Product> getProducts() {
+        return new ArrayList<>(products);
+    }
+
+    public void loadProducts(List<Product> savedProducts) {
+        products.clear();
+        for (Product product : savedProducts) {
+            if (findById(product.getId()) == null) {
+                products.add(product);
+            }
+        }
+    }
 }
